@@ -29,7 +29,7 @@ export default async function HomePage() {
     <div className={styles.page}>
       <h1 className={styles.title}>내가 자주 마시는 그 음료, 당류는 몇 위일까?</h1>
       <p className={styles.lead}>
-        식품의약품안전처 공식 영양정보로 카페 음료 한 잔에 든 당류를 찾아보고 비교하는 사이트입니다.
+        평소 즐겨 마시는 음료를 검색해 보세요. 식품의약품안전처 공식 영양정보로 한 잔에 당류가 얼마나 들었는지, 다른 음료와 비교하면 어느 정도인지 바로 알려 드려요.
       </p>
 
       <HomeSearch />
