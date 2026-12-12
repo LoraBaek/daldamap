@@ -1,0 +1,16 @@
+.env
+.env*.local
+.venv/
+__pycache__/
+*.pyc
+/node_modules/
+/.next/
+/out/
+/build/
+/data/raw/
+/practice/
+/sample.json
+/raw_sample.json
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store

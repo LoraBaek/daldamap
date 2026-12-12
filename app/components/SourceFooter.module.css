@@ -1,0 +1,17 @@
+.footer {
+  margin-top: 64px;
+  border-top: 1px solid var(--color-border);
+  background: var(--color-bg-soft);
+}
+
+.inner {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 16px;
+  font-size: 13px;
+  color: var(--color-text-sub);
+}
+
+.inner p {
+  margin: 2px 0;
+}

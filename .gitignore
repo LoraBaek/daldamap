@@ -1,0 +1,27 @@
+# 인증키 (.env.example만 예외)
+.env*
+!.env.example
+
+# Python
+/.venv/
+__pycache__/
+*.pyc
+
+# Node / Next.js
+/node_modules/
+/.next/
+/out/
+/build/
+next-env.d.ts
+*.tsbuildinfo
+npm-debug.log*
+
+# 수집 원본과 실습 파일
+/data/raw/
+/practice/
+/sample.json
+/raw_sample.json
+
+# 운영체제
+.DS_Store
+Thumbs.db

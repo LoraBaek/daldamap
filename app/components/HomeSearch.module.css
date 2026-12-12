@@ -1,0 +1,121 @@
+.wrap {
+  width: 100%;
+}
+
+.searchBox {
+  position: relative;
+}
+
+.input {
+  width: 100%;
+  padding: 16px 18px;
+  font-size: 18px;
+  color: var(--color-text);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+}
+
+.input:focus {
+  outline: 2px solid var(--color-text);
+  outline-offset: 1px;
+}
+
+.list {
+  position: absolute;
+  z-index: 10;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  max-height: 420px;
+  overflow-y: auto;
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+}
+
+.option {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+  cursor: pointer;
+}
+
+.optionActive {
+  background: var(--color-bg-soft);
+}
+
+.optionText {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.brand {
+  font-size: 13px;
+  color: var(--color-text-sub);
+}
+
+.name {
+  overflow-wrap: anywhere;
+}
+
+.sugar {
+  font-weight: 700;
+  color: var(--color-sugar);
+  white-space: nowrap;
+}
+
+.message {
+  margin: 8px 0 0;
+  font-size: 14px;
+  color: var(--color-text-sub);
+}
+
+.quick {
+  margin-top: 16px;
+}
+
+.quickLabel {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: var(--color-text-sub);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chip,
+.random {
+  padding: 6px 14px;
+  font-size: 14px;
+  color: var(--color-text);
+  background: var(--color-bg-soft);
+  border: 1px solid var(--color-border);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.chip:hover,
+.random:hover:not(:disabled) {
+  border-color: var(--color-text-sub);
+}
+
+.random {
+  margin-top: 12px;
+  background: var(--color-bg);
+}
+
+.random:disabled {
+  color: var(--color-text-sub);
+  cursor: default;
+}

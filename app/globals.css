@@ -1,0 +1,35 @@
+:root {
+  --color-bg: #ffffff;
+  --color-text: #191c20;
+  --color-text-sub: #6b7280;
+  --color-border: #e6e8eb;
+  --color-bg-soft: #f4f5f7;
+  --color-sugar: #d6536b;
+  --color-energy: #3b7dd8;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: system-ui, -apple-system, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+main {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 64px;
+}

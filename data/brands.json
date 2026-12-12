@@ -1,0 +1,282 @@
+{
+  "checked_at": "2026-12-12",
+  "filter": {
+    "FOOD_CAT1_NM": "음료 및 차류",
+    "DB_CLASS_NM": "상용제품"
+  },
+  "brands": [
+    {
+      "id": "brand-001",
+      "maker_name": "커피에반하다",
+      "count": 528,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-002",
+      "maker_name": "이디야",
+      "count": 335,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-003",
+      "maker_name": "매머드 익스프레스",
+      "count": 273,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-004",
+      "maker_name": "요거프레소",
+      "count": 255,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-005",
+      "maker_name": "더리터",
+      "count": 254,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-006",
+      "maker_name": "팔공티",
+      "count": 238,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-007",
+      "maker_name": "바나프레소",
+      "count": 221,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-008",
+      "maker_name": "공차",
+      "count": 211,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-009",
+      "maker_name": "아임일리터",
+      "count": 206,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-010",
+      "maker_name": "더벤티",
+      "count": 203,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-011",
+      "maker_name": "빽다방",
+      "count": 200,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-012",
+      "maker_name": "파스쿠찌",
+      "count": 185,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-013",
+      "maker_name": "달콤",
+      "count": 181,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-014",
+      "maker_name": "커피마마",
+      "count": 175,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-015",
+      "maker_name": "메가커피",
+      "count": 163,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-016",
+      "maker_name": "드롭탑",
+      "count": 160,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-017",
+      "maker_name": "카페베네",
+      "count": 157,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-018",
+      "maker_name": "투썸플레이스",
+      "count": 151,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-019",
+      "maker_name": "커피:니",
+      "count": 134,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-020",
+      "maker_name": "커피베이",
+      "count": 133,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-021",
+      "maker_name": "블루샥",
+      "count": 128,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-022",
+      "maker_name": "할리스",
+      "count": 121,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-023",
+      "maker_name": "스타벅스",
+      "count": 120,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-024",
+      "maker_name": "카페게이트",
+      "count": 120,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-025",
+      "maker_name": "스무디킹",
+      "count": 118,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-026",
+      "maker_name": "토프레소",
+      "count": 100,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-027",
+      "maker_name": "탐앤탐스",
+      "count": 99,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-028",
+      "maker_name": "디저트39",
+      "count": 94,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-029",
+      "maker_name": "카페띠아모",
+      "count": 76,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-030",
+      "maker_name": "엔제리너스",
+      "count": 73,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-031",
+      "maker_name": "청자다방",
+      "count": 67,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-032",
+      "maker_name": "컴포즈커피",
+      "count": 62,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-033",
+      "maker_name": "카페봄봄",
+      "count": 60,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-034",
+      "maker_name": "카페루앤비",
+      "count": 57,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-035",
+      "maker_name": "베러댄와플",
+      "count": 44,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-036",
+      "maker_name": "테스트",
+      "count": 42,
+      "include": false,
+      "reason": "시험용 데이터로 보임"
+    },
+    {
+      "id": "brand-037",
+      "maker_name": "커피빈",
+      "count": 14,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-038",
+      "maker_name": "롤링핀",
+      "count": 2,
+      "include": true,
+      "reason": ""
+    },
+    {
+      "id": "brand-039",
+      "maker_name": "롯데리아",
+      "count": 1,
+      "include": false,
+      "reason": "카페용 데이터로 보기 어려움"
+    }
+  ]
+}

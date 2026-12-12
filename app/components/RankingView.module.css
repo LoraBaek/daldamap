@@ -1,0 +1,150 @@
+.page {
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+.title {
+  margin: 24px 0 8px;
+  font-size: 28px;
+}
+
+.lead,
+.note {
+  margin: 0 0 12px;
+  color: var(--color-text-sub);
+  font-size: 14px;
+}
+
+.toggle {
+  display: inline-flex;
+  margin-top: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.toggleButton {
+  padding: 8px 18px;
+  font-size: 15px;
+  color: var(--color-text-sub);
+  background: var(--color-bg);
+  border: 0;
+  cursor: pointer;
+}
+
+.toggleButton + .toggleButton {
+  border-left: 1px solid var(--color-border);
+}
+
+.toggleActive {
+  color: var(--color-text);
+  font-weight: 700;
+  background: var(--color-bg-soft);
+}
+
+.section {
+  margin-top: 40px;
+}
+
+.sectionTitle {
+  margin: 0 0 8px;
+  font-size: 20px;
+}
+
+.subTitle {
+  margin: 24px 0 4px;
+  font-size: 16px;
+}
+
+.list {
+  margin: 0 0 8px;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--color-border);
+}
+
+.list > li {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) minmax(60px, 140px) auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 4px;
+}
+
+/* 브랜드 줄은 순위 칸이 없다 */
+li.row {
+  grid-template-columns: minmax(0, 1fr) minmax(60px, 160px) auto;
+}
+
+.link {
+  text-decoration: none;
+}
+
+.link:hover {
+  background: var(--color-bg-soft);
+}
+
+.rank {
+  width: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.rowHead {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.name {
+  font-size: 15px;
+}
+
+.meta {
+  font-size: 13px;
+  color: var(--color-text-sub);
+}
+
+.check {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 6px;
+  font-size: 12px;
+  color: var(--color-text-sub);
+  background: var(--color-bg-soft);
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+}
+
+.barTrack {
+  display: block;
+  height: 10px;
+  background: var(--color-bg-soft);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.bar {
+  display: block;
+  height: 100%;
+}
+
+.barSugar {
+  background: var(--color-sugar);
+}
+
+.barEnergy {
+  background: var(--color-energy);
+}
+
+.value {
+  min-width: 72px;
+  font-weight: 700;
+  text-align: right;
+  white-space: nowrap;
+}

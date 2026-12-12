@@ -1,0 +1,1235 @@
+{
+  "source": {
+    "data": {
+      "provider": "식품의약품안전처",
+      "name": "식품의약품안전처_식품영양성분DB정보",
+      "url": "https://www.data.go.kr/data/15127578/openapi.do",
+      "license": "이용허락범위 제한 없음"
+    },
+    "collected_at": "20261212_142816",
+    "last_data_update": "2026-11-25",
+    "raw_count": 5761,
+    "source_count": 5718,
+    "count": 5716,
+    "stores": {
+      "source": "공정거래위원회 가맹사업거래 정보공개서",
+      "source_url": "https://www.ftc.go.kr/www/selectBbsNttView.do?bordCd=3&key=12&nttSn=47332&pageIndex=1&pageUnit=10&searchCnd=all&searchCtgry=01%2C02",
+      "base_year": "2025",
+      "checked_at": "2026-12-12"
+    },
+    "note": "cup_sugar, cup_energy는 기준량당 값 × 식품중량 ÷ 기준량으로 계산한 값"
+  },
+  "top_sugar": [
+    {
+      "rank": 1,
+      "id": "D220-748000000-1570",
+      "name": "커피_커반 믹스커피 아이스(ICED) (Venti)",
+      "brand": "커피에반하다",
+      "volume": "720mL",
+      "cup_sugar": 230.04,
+      "cup_energy": 230.4,
+      "needs_check": true
+    },
+    {
+      "rank": 2,
+      "id": "D220-737000000-1295",
+      "name": "스무디_포도베리 크러쉬 (더벤티)",
+      "brand": "더벤티",
+      "volume": "960mL",
+      "cup_sugar": 195.07,
+      "cup_energy": 873.6,
+      "needs_check": false
+    },
+    {
+      "rank": 3,
+      "id": "D220-737000000-0599",
+      "name": "스무디_수박 슬러피 아이스(ICED) (L)",
+      "brand": "더리터",
+      "volume": "946g",
+      "cup_sugar": 192.04,
+      "cup_energy": 927.08,
+      "needs_check": false
+    },
+    {
+      "rank": 4,
+      "id": "D220-748000000-1568",
+      "name": "커피_커반 믹스커피 아이스(ICED) (Mini Venti)",
+      "brand": "커피에반하다",
+      "volume": "570mL",
+      "cup_sugar": 186.96,
+      "cup_energy": 182.4,
+      "needs_check": true
+    },
+    {
+      "rank": 5,
+      "id": "D220-737000000-1138",
+      "name": "스무디_유자배 크러쉬 (더벤티)",
+      "brand": "더벤티",
+      "volume": "960mL",
+      "cup_sugar": 186.05,
+      "cup_energy": 844.8,
+      "needs_check": false
+    },
+    {
+      "rank": 6,
+      "id": "D220-723000000-0920",
+      "name": "라떼_초코 바나나 라떼 핫(HOT) (Venti)",
+      "brand": "커피에반하다",
+      "volume": "720mL",
+      "cup_sugar": 174.02,
+      "cup_energy": 561.6,
+      "needs_check": true
+    },
+    {
+      "rank": 7,
+      "id": "D220-748000000-1649",
+      "name": "커피_팔공믹스 냉커피 아이스(ICED) 빅사이즈",
+      "brand": "팔공티",
+      "volume": "671.4g",
+      "cup_sugar": 170.47,
+      "cup_energy": 490.12,
+      "needs_check": true
+    },
+    {
+      "rank": 8,
+      "id": "D220-723000000-0918",
+      "name": "라떼_초코 바나나 라떼 핫(HOT) (Mini Venti)",
+      "brand": "커피에반하다",
+      "volume": "570mL",
+      "cup_sugar": 166.95,
+      "cup_energy": 495.9,
+      "needs_check": true
+    },
+    {
+      "rank": 9,
+      "id": "D220-748000000-1567",
+      "name": "커피_커반 믹스커피 아이스(ICED) (Grande)",
+      "brand": "커피에반하다",
+      "volume": "480mL",
+      "cup_sugar": 165.98,
+      "cup_energy": 163.2,
+      "needs_check": true
+    },
+    {
+      "rank": 10,
+      "id": "D220-748000000-1651",
+      "name": "커피_팔공믹스 핫커피 핫(HOT) 빅사이즈",
+      "brand": "팔공티",
+      "volume": "579.8g",
+      "cup_sugar": 165.94,
+      "cup_energy": 446.45,
+      "needs_check": true
+    }
+  ],
+  "brands": [
+    {
+      "brand": "메가커피",
+      "official_name": "메가엠지씨커피",
+      "stores": 3325,
+      "drinks": 163,
+      "top_volume": "591mL",
+      "top_volume_count": 86,
+      "top_volume_share_pct": 52.76,
+      "cup_sugar_median": 31.38,
+      "cup_sugar_n": 163,
+      "cup_energy_median": 277.77,
+      "cup_energy_n": 163
+    },
+    {
+      "brand": "컴포즈커피",
+      "official_name": "컴포즈커피",
+      "stores": 2649,
+      "drinks": 62,
+      "top_volume": "591mL",
+      "top_volume_count": 60,
+      "top_volume_share_pct": 96.77,
+      "cup_sugar_median": 42.05,
+      "cup_sugar_n": 62,
+      "cup_energy_median": 325.05,
+      "cup_energy_n": 62
+    },
+    {
+      "brand": "이디야",
+      "official_name": "이디야커피",
+      "stores": 2562,
+      "drinks": 335,
+      "top_volume": "414g",
+      "top_volume_count": 79,
+      "top_volume_share_pct": 23.58,
+      "cup_sugar_median": 33.0,
+      "cup_sugar_n": 335,
+      "cup_energy_median": 256.68,
+      "cup_energy_n": 335
+    },
+    {
+      "brand": "빽다방",
+      "official_name": "빽다방",
+      "stores": 1712,
+      "drinks": 200,
+      "top_volume": "710mL",
+      "top_volume_count": 107,
+      "top_volume_share_pct": 53.5,
+      "cup_sugar_median": 48.99,
+      "cup_sugar_n": 198,
+      "cup_energy_median": 312.4,
+      "cup_energy_n": 200
+    },
+    {
+      "brand": "투썸플레이스",
+      "official_name": "투썸플레이스",
+      "stores": 1510,
+      "drinks": 151,
+      "top_volume": "473g",
+      "top_volume_count": 56,
+      "top_volume_share_pct": 37.09,
+      "cup_sugar_median": 42.0,
+      "cup_sugar_n": 128,
+      "cup_energy_median": 273.35,
+      "cup_energy_n": 151
+    }
+  ],
+  "common_menus": {
+    "all_5": [
+      {
+        "menu": "아메리카노",
+        "brands_sold": 5,
+        "brands": {
+          "메가커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 0.0,
+            "cup_sugar_n": 2,
+            "volume_median": 650.5,
+            "volume_unit": "mL",
+            "names": [
+              "커피_아메리카노 아이스(ICED)",
+              "커피_아메리카노 핫(HOT)"
+            ]
+          },
+          "컴포즈커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 0.0,
+            "cup_sugar_n": 2,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "커피_아메리카노 아이스(ICED)",
+              "커피_아메리카노 핫(HOT)"
+            ]
+          },
+          "이디야": {
+            "sold": true,
+            "n": 12,
+            "cup_sugar_median": 0.0,
+            "cup_sugar_n": 12,
+            "volume_median": null,
+            "volume_unit": [
+              "g",
+              "mL"
+            ],
+            "names": [
+              "커피_아메리카노 아이스(ICED) (EX)",
+              "커피_아메리카노 아이스(ICED)",
+              "커피_아메리카노 핫(HOT) (EX)",
+              "커피_아메리카노 핫(HOT)",
+              "커피_디카페인 카페 아메리카노 아이스(ICED) (EX)",
+              "커피_디카페인 카페 아메리카노 아이스(ICED) (L)",
+              "커피_디카페인 카페 아메리카노 핫(HOT) (EX)",
+              "커피_디카페인 카페 아메리카노 핫(HOT) (L)",
+              "커피_카페 아메리카노 아이스(ICED) (EX)",
+              "커피_카페 아메리카노 아이스(ICED) (L)",
+              "커피_카페 아메리카노 핫(HOT) (EX)",
+              "커피_카페 아메리카노 핫(HOT) (L)"
+            ]
+          },
+          "빽다방": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 0.0,
+            "cup_sugar_n": 2,
+            "volume_median": 591.5,
+            "volume_unit": "mL",
+            "names": [
+              "커피_아메리카노 아이스(ICED)",
+              "커피_아메리카노 핫(HOT)"
+            ]
+          },
+          "투썸플레이스": {
+            "sold": true,
+            "n": 4,
+            "cup_sugar_median": null,
+            "cup_sugar_n": 0,
+            "volume_median": 414.0,
+            "volume_unit": "g",
+            "names": [
+              "커피_아메리카노 아이스(ICED) (L)",
+              "커피_아메리카노 아이스(ICED) (R)",
+              "커피_아메리카노 핫(HOT) (L)",
+              "커피_아메리카노 핫(HOT) (R)"
+            ]
+          }
+        },
+        "gap": {
+          "lowest": null,
+          "highest": null,
+          "max_minus_min": 0.0,
+          "note": "모든 값이 같음"
+        }
+      },
+      {
+        "menu": "카페라떼",
+        "brands_sold": 5,
+        "brands": {
+          "메가커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 10.02,
+            "cup_sugar_n": 2,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "커피_카페라떼 아이스(ICED)",
+              "커피_카페라떼 핫(HOT)"
+            ]
+          },
+          "컴포즈커피": {
+            "sold": true,
+            "n": 4,
+            "cup_sugar_median": 11.5,
+            "cup_sugar_n": 4,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "커피_디카페인라떼 아이스(ICED)",
+              "커피_디카페인라떼 핫(HOT)",
+              "커피_카페라떼 아이스(ICED)",
+              "커피_카페라떼 핫(HOT)"
+            ]
+          },
+          "이디야": {
+            "sold": true,
+            "n": 10,
+            "cup_sugar_median": 12.04,
+            "cup_sugar_n": 10,
+            "volume_median": null,
+            "volume_unit": [
+              "g",
+              "mL"
+            ],
+            "names": [
+              "커피_카페 라떼 아이스(ICED)",
+              "커피_카페 라떼 핫(HOT)",
+              "커피_디카페인 카페 라떼 아이스(ICED) (EX)",
+              "커피_디카페인 카페 라떼 아이스(ICED) (L)",
+              "커피_디카페인 카페 라떼 핫(HOT) (EX)",
+              "커피_디카페인 카페 라떼 핫(HOT) (L)",
+              "커피_카페 라떼 아이스(ICED) (EX)",
+              "커피_카페 라떼 아이스(ICED) (L)",
+              "커피_카페 라떼 핫(HOT) (EX)",
+              "커피_카페 라떼 핫(HOT) (L)"
+            ]
+          },
+          "빽다방": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 9.5,
+            "cup_sugar_n": 2,
+            "volume_median": 591.5,
+            "volume_unit": "mL",
+            "names": [
+              "커피_카페 라떼 아이스(ICED)",
+              "커피_카페 라떼 핫(HOT)"
+            ]
+          },
+          "투썸플레이스": {
+            "sold": true,
+            "n": 5,
+            "cup_sugar_median": 9.99,
+            "cup_sugar_n": 5,
+            "volume_median": 473.0,
+            "volume_unit": "g",
+            "names": [
+              "커피_카페 라떼 아이스(ICED) (L)",
+              "커피_카페 라떼 아이스(ICED) (Max)",
+              "커피_카페 라떼 아이스(ICED) (R)",
+              "커피_카페 라떼 핫(HOT) (L)",
+              "커피_카페 라떼 핫(HOT) (R)"
+            ]
+          }
+        },
+        "gap": {
+          "lowest": [
+            "빽다방"
+          ],
+          "highest": [
+            "이디야"
+          ],
+          "max_minus_min": 2.54,
+          "note": ""
+        }
+      },
+      {
+        "menu": "카페모카",
+        "brands_sold": 5,
+        "brands": {
+          "메가커피": {
+            "sold": true,
+            "n": 4,
+            "cup_sugar_median": 31.12,
+            "cup_sugar_n": 4,
+            "volume_median": null,
+            "volume_unit": [
+              "g",
+              "mL"
+            ],
+            "names": [
+              "커피_카페모카 아이스(ICED)",
+              "커피_카페모카 핫(HOT)",
+              "커피_카페모카 아이스(ICED)",
+              "커피_카페모카 핫(HOT)"
+            ]
+          },
+          "컴포즈커피": {
+            "sold": true,
+            "n": 1,
+            "cup_sugar_median": 28.19,
+            "cup_sugar_n": 1,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "커피_카페모카 아이스(ICED)"
+            ]
+          },
+          "이디야": {
+            "sold": true,
+            "n": 12,
+            "cup_sugar_median": 38.0,
+            "cup_sugar_n": 12,
+            "volume_median": null,
+            "volume_unit": [
+              "g",
+              "mL"
+            ],
+            "names": [
+              "커피_카페모카 아이스(ICED) (EX)",
+              "커피_카페모카 아이스(ICED)",
+              "커피_카페모카 핫(HOT) (EX)",
+              "커피_카페모카 핫(HOT)",
+              "커피_디카페인 카페 모카 아이스(ICED) (EX)",
+              "커피_디카페인 카페 모카 아이스(ICED) (L)",
+              "커피_디카페인 카페 모카 핫(HOT) (EX)",
+              "커피_디카페인 카페 모카 핫(HOT) (L)",
+              "커피_카페 모카 아이스(ICED) (EX)",
+              "커피_카페 모카 아이스(ICED) (L)",
+              "커피_카페 모카 핫(HOT) (EX)",
+              "커피_카페 모카 핫(HOT) (L)"
+            ]
+          },
+          "빽다방": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 34.01,
+            "cup_sugar_n": 2,
+            "volume_median": 591.5,
+            "volume_unit": "mL",
+            "names": [
+              "커피_카페모카 아이스(ICED)",
+              "커피_카페모카 핫(HOT)"
+            ]
+          },
+          "투썸플레이스": {
+            "sold": true,
+            "n": 5,
+            "cup_sugar_median": 36.0,
+            "cup_sugar_n": 5,
+            "volume_median": 473.0,
+            "volume_unit": "g",
+            "names": [
+              "커피_카페모카 아이스(ICED) (L)",
+              "커피_카페모카 아이스(ICED) (Max)",
+              "커피_카페모카 아이스(ICED) (R)",
+              "커피_카페모카 핫(HOT) (L)",
+              "커피_카페모카 핫(HOT) (R)"
+            ]
+          }
+        },
+        "gap": {
+          "lowest": [
+            "컴포즈커피"
+          ],
+          "highest": [
+            "이디야"
+          ],
+          "max_minus_min": 9.81,
+          "note": ""
+        }
+      },
+      {
+        "menu": "카라멜마끼아또",
+        "brands_sold": 5,
+        "brands": {
+          "메가커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 19.71,
+            "cup_sugar_n": 2,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "커피_카라멜마끼아또 아이스(ICED)",
+              "커피_카라멜마끼아또 핫(HOT)"
+            ]
+          },
+          "컴포즈커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 33.3,
+            "cup_sugar_n": 2,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "커피_카라멜마끼아또 아이스(ICED)",
+              "커피_카라멜마끼아또 핫(HOT)"
+            ]
+          },
+          "이디야": {
+            "sold": true,
+            "n": 8,
+            "cup_sugar_median": 43.03,
+            "cup_sugar_n": 8,
+            "volume_median": 591.5,
+            "volume_unit": "mL",
+            "names": [
+              "커피_디카페인 카라멜 마끼아또 아이스(ICED) (EX)",
+              "커피_디카페인 카라멜 마끼아또 아이스(ICED) (L)",
+              "커피_디카페인 카라멜 마끼아또 핫(HOT) (EX)",
+              "커피_디카페인 카라멜 마끼아또 핫(HOT) (L)",
+              "커피_카라멜 마끼아또 아이스(ICED) (EX)",
+              "커피_카라멜 마끼아또 아이스(ICED) (L)",
+              "커피_카라멜 마끼아또 핫(HOT) (EX)",
+              "커피_카라멜 마끼아또 핫(HOT) (L)"
+            ]
+          },
+          "빽다방": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 41.48,
+            "cup_sugar_n": 2,
+            "volume_median": 591.5,
+            "volume_unit": "mL",
+            "names": [
+              "커피_카라멜마키아또 아이스(ICED)",
+              "커피_카라멜마키아또 핫(HOT)"
+            ]
+          },
+          "투썸플레이스": {
+            "sold": true,
+            "n": 5,
+            "cup_sugar_median": 29.99,
+            "cup_sugar_n": 5,
+            "volume_median": 473.0,
+            "volume_unit": "g",
+            "names": [
+              "커피_카라멜마키아또 아이스(ICED) (L)",
+              "커피_카라멜마키아또 아이스(ICED) (Max)",
+              "커피_카라멜마키아또 아이스(ICED) (R)",
+              "커피_카라멜마키아또 핫(HOT) (L)",
+              "커피_카라멜마키아또 핫(HOT) (R)"
+            ]
+          }
+        },
+        "gap": {
+          "lowest": [
+            "메가커피"
+          ],
+          "highest": [
+            "이디야"
+          ],
+          "max_minus_min": 23.32,
+          "note": ""
+        }
+      },
+      {
+        "menu": "밀크티",
+        "brands_sold": 5,
+        "brands": {
+          "메가커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 17.46,
+            "cup_sugar_n": 2,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "라떼_로얄 밀크티 아이스(ICED)",
+              "라떼_로얄 밀크티 핫(HOT)"
+            ]
+          },
+          "컴포즈커피": {
+            "sold": true,
+            "n": 1,
+            "cup_sugar_median": 38.59,
+            "cup_sugar_n": 1,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "밀크티/버블티_밀크티 아이스(ICED)"
+            ]
+          },
+          "이디야": {
+            "sold": true,
+            "n": 4,
+            "cup_sugar_median": 23.49,
+            "cup_sugar_n": 4,
+            "volume_median": null,
+            "volume_unit": [
+              "g",
+              "mL"
+            ],
+            "names": [
+              "밀크티/버블티_밀크티 아이스(ICED) (EX)",
+              "밀크티/버블티_밀크티 핫(HOT) (EX)",
+              "밀크티/버블티_밀크티 아이스(ICED)",
+              "밀크티/버블티_밀크티 핫(HOT)"
+            ]
+          },
+          "빽다방": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 36.0,
+            "cup_sugar_n": 2,
+            "volume_median": 591.5,
+            "volume_unit": "mL",
+            "names": [
+              "밀크티/버블티_밀크티 아이스(ICED)",
+              "밀크티/버블티_밀크티 핫(HOT)"
+            ]
+          },
+          "투썸플레이스": {
+            "sold": true,
+            "n": 4,
+            "cup_sugar_median": 25.02,
+            "cup_sugar_n": 4,
+            "volume_median": 443.5,
+            "volume_unit": "g",
+            "names": [
+              "밀크티/버블티_로얄 밀크티 아이스(ICED) (L)",
+              "밀크티/버블티_로얄 밀크티 아이스(ICED) (R)",
+              "밀크티/버블티_로얄 밀크티 핫(HOT) (L)",
+              "밀크티/버블티_로얄 밀크티 핫(HOT) (R)"
+            ]
+          }
+        },
+        "gap": {
+          "lowest": [
+            "메가커피"
+          ],
+          "highest": [
+            "컴포즈커피"
+          ],
+          "max_minus_min": 21.13,
+          "note": ""
+        }
+      },
+      {
+        "menu": "고구마라떼",
+        "brands_sold": 5,
+        "brands": {
+          "메가커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 20.21,
+            "cup_sugar_n": 2,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "라떼_고구마라떼 아이스(ICED)",
+              "라떼_고구마라떼 핫(HOT)"
+            ]
+          },
+          "컴포즈커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 39.89,
+            "cup_sugar_n": 2,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "라떼_고구마라떼 아이스(ICED)",
+              "라떼_고구마라떼 핫(HOT)"
+            ]
+          },
+          "이디야": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 37.02,
+            "cup_sugar_n": 2,
+            "volume_median": 399.0,
+            "volume_unit": "mL",
+            "names": [
+              "라떼_고구마 라떼 아이스(ICED)",
+              "라떼_고구마 라떼 핫(HOT)"
+            ]
+          },
+          "빽다방": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 63.51,
+            "cup_sugar_n": 2,
+            "volume_median": 591.5,
+            "volume_unit": "mL",
+            "names": [
+              "라떼_고구마 라떼 아이스(ICED)",
+              "라떼_고구마 라떼 핫(HOT)"
+            ]
+          },
+          "투썸플레이스": {
+            "sold": true,
+            "n": 4,
+            "cup_sugar_median": 38.01,
+            "cup_sugar_n": 4,
+            "volume_median": 443.5,
+            "volume_unit": "g",
+            "names": [
+              "라떼_고구마 라떼 아이스(ICED) (R)",
+              "라떼_고구마 라떼 아이스(ICED) (L)",
+              "라떼_고구마 라떼 핫(HOT) (L)",
+              "라떼_고구마 라떼 핫(HOT) (R)"
+            ]
+          }
+        },
+        "gap": {
+          "lowest": [
+            "메가커피"
+          ],
+          "highest": [
+            "빽다방"
+          ],
+          "max_minus_min": 43.3,
+          "note": ""
+        }
+      }
+    ],
+    "in_4": [
+      {
+        "menu": "자몽차",
+        "brands_sold": 4,
+        "brands": {
+          "메가커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 58.3,
+            "cup_sugar_n": 2,
+            "volume_median": 650.5,
+            "volume_unit": "mL",
+            "names": [
+              "자몽차_자몽차 아이스(ICED)",
+              "자몽차_자몽차 핫(HOT)"
+            ]
+          },
+          "컴포즈커피": {
+            "sold": true,
+            "n": 1,
+            "cup_sugar_median": 49.11,
+            "cup_sugar_n": 1,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "자몽차_자몽티"
+            ]
+          },
+          "이디야": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 41.95,
+            "cup_sugar_n": 2,
+            "volume_median": null,
+            "volume_unit": [
+              "g",
+              "mL"
+            ],
+            "names": [
+              "자몽차_자몽차",
+              "자몽차_자몽차 핫(HOT)"
+            ]
+          },
+          "빽다방": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 58.98,
+            "cup_sugar_n": 2,
+            "volume_median": 591.5,
+            "volume_unit": "mL",
+            "names": [
+              "자몽차_자몽티 아이스(ICED)",
+              "자몽차_자몽티 핫(HOT)"
+            ]
+          },
+          "투썸플레이스": {
+            "sold": false,
+            "n": 0,
+            "cup_sugar_median": null,
+            "volume_median": null,
+            "volume_unit": null,
+            "names": []
+          }
+        },
+        "gap": {
+          "lowest": [
+            "이디야"
+          ],
+          "highest": [
+            "빽다방"
+          ],
+          "max_minus_min": 17.03,
+          "note": ""
+        }
+      },
+      {
+        "menu": "레몬차",
+        "brands_sold": 4,
+        "brands": {
+          "메가커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 62.48,
+            "cup_sugar_n": 2,
+            "volume_median": 650.5,
+            "volume_unit": "mL",
+            "names": [
+              "레몬차_레몬차 아이스(ICED)",
+              "레몬차_레몬차 핫(HOT)"
+            ]
+          },
+          "컴포즈커피": {
+            "sold": true,
+            "n": 1,
+            "cup_sugar_median": 50.29,
+            "cup_sugar_n": 1,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "레몬차_레몬티"
+            ]
+          },
+          "이디야": {
+            "sold": true,
+            "n": 3,
+            "cup_sugar_median": 44.46,
+            "cup_sugar_n": 3,
+            "volume_median": null,
+            "volume_unit": [
+              "g",
+              "mL"
+            ],
+            "names": [
+              "레몬차_레몬차",
+              "아이스티_레몬 아이스티",
+              "아이스티_레몬 아이스티 (EX)"
+            ]
+          },
+          "빽다방": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 66.47,
+            "cup_sugar_n": 2,
+            "volume_median": 591.5,
+            "volume_unit": "mL",
+            "names": [
+              "레몬차_레몬티 아이스(ICED)",
+              "레몬차_레몬티 핫(HOT)"
+            ]
+          },
+          "투썸플레이스": {
+            "sold": false,
+            "n": 0,
+            "cup_sugar_median": null,
+            "volume_median": null,
+            "volume_unit": null,
+            "names": []
+          }
+        },
+        "gap": {
+          "lowest": [
+            "이디야"
+          ],
+          "highest": [
+            "빽다방"
+          ],
+          "max_minus_min": 22.01,
+          "note": ""
+        }
+      },
+      {
+        "menu": "바닐라라떼",
+        "brands_sold": 4,
+        "brands": {
+          "메가커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 26.66,
+            "cup_sugar_n": 2,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "커피_바닐라라떼 아이스(ICED)",
+              "커피_바닐라라떼 핫(HOT)"
+            ]
+          },
+          "컴포즈커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 27.51,
+            "cup_sugar_n": 2,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "라떼_바닐라라떼 아이스(ICED)",
+              "라떼_바닐라라떼 핫(HOT)"
+            ]
+          },
+          "이디야": {
+            "sold": true,
+            "n": 10,
+            "cup_sugar_median": 28.99,
+            "cup_sugar_n": 10,
+            "volume_median": null,
+            "volume_unit": [
+              "g",
+              "mL"
+            ],
+            "names": [
+              "커피_바닐라 라떼 아이스(ICED)",
+              "커피_바닐라 라떼 핫(HOT)",
+              "커피_디카페인 바닐라 라떼 아이스(ICED) (EX)",
+              "커피_디카페인 바닐라 라떼 아이스(ICED) (L)",
+              "커피_디카페인 바닐라 라떼 핫(HOT) (EX)",
+              "커피_디카페인 바닐라 라떼 핫(HOT) (L)",
+              "커피_바닐라 라떼 아이스(ICED) (EX)",
+              "커피_바닐라 라떼 아이스(ICED) (L)",
+              "커피_바닐라 라떼 핫(HOT) (EX)",
+              "커피_바닐라 라떼 핫(HOT) (L)"
+            ]
+          },
+          "빽다방": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 36.49,
+            "cup_sugar_n": 2,
+            "volume_median": 591.5,
+            "volume_unit": "mL",
+            "names": [
+              "커피_바닐라 라떼 아이스(ICED)",
+              "커피_바닐라 라떼 핫(HOT)"
+            ]
+          },
+          "투썸플레이스": {
+            "sold": false,
+            "n": 0,
+            "cup_sugar_median": null,
+            "volume_median": null,
+            "volume_unit": null,
+            "names": []
+          }
+        },
+        "gap": {
+          "lowest": [
+            "메가커피"
+          ],
+          "highest": [
+            "빽다방"
+          ],
+          "max_minus_min": 9.83,
+          "note": ""
+        }
+      },
+      {
+        "menu": "카푸치노",
+        "brands_sold": 4,
+        "brands": {
+          "메가커피": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 2.28,
+            "cup_sugar_n": 2,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "커피_카푸치노 아이스(ICED)",
+              "커피_카푸치노 핫(HOT)"
+            ]
+          },
+          "컴포즈커피": {
+            "sold": true,
+            "n": 1,
+            "cup_sugar_median": 12.88,
+            "cup_sugar_n": 1,
+            "volume_median": 591.0,
+            "volume_unit": "mL",
+            "names": [
+              "커피_카푸치노 핫(HOT)"
+            ]
+          },
+          "이디야": {
+            "sold": true,
+            "n": 4,
+            "cup_sugar_median": 9.5,
+            "cup_sugar_n": 4,
+            "volume_median": 532.0,
+            "volume_unit": "mL",
+            "names": [
+              "커피_디카페인 카푸치노 아이스(ICED)",
+              "커피_디카페인 카푸치노 핫(HOT)",
+              "커피_카푸치노 아이스(ICED)",
+              "커피_카푸치노 핫(HOT)"
+            ]
+          },
+          "빽다방": {
+            "sold": false,
+            "n": 0,
+            "cup_sugar_median": null,
+            "volume_median": null,
+            "volume_unit": null,
+            "names": []
+          },
+          "투썸플레이스": {
+            "sold": true,
+            "n": 2,
+            "cup_sugar_median": 10.52,
+            "cup_sugar_n": 2,
+            "volume_median": 414.0,
+            "volume_unit": "g",
+            "names": [
+              "커피_카푸치노 핫(HOT) (L)",
+              "커피_카푸치노 핫(HOT) (R)"
+            ]
+          }
+        },
+        "gap": {
+          "lowest": [
+            "메가커피"
+          ],
+          "highest": [
+            "컴포즈커피"
+          ],
+          "max_minus_min": 10.6,
+          "note": ""
+        }
+      }
+    ],
+    "fewer": [
+      {
+        "menu": "녹차라떼",
+        "brands_sold": 3
+      }
+    ]
+  },
+  "category_sugar": [
+    {
+      "category": "커피",
+      "n": 1752,
+      "median": 25.01,
+      "q1": 9.17,
+      "q3": 38.22
+    },
+    {
+      "category": "스무디",
+      "n": 1099,
+      "median": 58.82,
+      "q1": 43.0,
+      "q3": 75.02
+    },
+    {
+      "category": "라떼",
+      "n": 982,
+      "median": 37.01,
+      "q1": 27.99,
+      "q3": 48.82
+    },
+    {
+      "category": "밀크티/버블티",
+      "n": 328,
+      "median": 35.0,
+      "q1": 23.93,
+      "q3": 50.63
+    },
+    {
+      "category": "에이드",
+      "n": 253,
+      "median": 40.97,
+      "q1": 28.08,
+      "q3": 55.2
+    },
+    {
+      "category": "과ㆍ채주스",
+      "n": 221,
+      "median": 34.99,
+      "q1": 23.01,
+      "q3": 46.98
+    },
+    {
+      "category": "기타차",
+      "n": 182,
+      "median": 33.99,
+      "q1": 14.97,
+      "q3": 47.02
+    },
+    {
+      "category": "허브차",
+      "n": 148,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0
+    },
+    {
+      "category": "아이스티",
+      "n": 106,
+      "median": 40.52,
+      "q1": 30.64,
+      "q3": 59.99
+    },
+    {
+      "category": "홍차",
+      "n": 65,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0
+    },
+    {
+      "category": "자몽차",
+      "n": 63,
+      "median": 34.02,
+      "q1": 26.3,
+      "q3": 48.72
+    },
+    {
+      "category": "유자차",
+      "n": 54,
+      "median": 49.01,
+      "q1": 34.02,
+      "q3": 63.99
+    },
+    {
+      "category": "레몬차",
+      "n": 48,
+      "median": 46.0,
+      "q1": 33.98,
+      "q3": 60.99
+    },
+    {
+      "category": "뱅쇼",
+      "n": 33,
+      "median": 36.01,
+      "q1": 32.02,
+      "q3": 42.01
+    },
+    {
+      "category": "기타음료",
+      "n": 31,
+      "median": 48.3,
+      "q1": 41.08,
+      "q3": 58.16
+    },
+    {
+      "category": "녹차",
+      "n": 27,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 0.0
+    },
+    {
+      "category": "귤차",
+      "n": 25,
+      "median": 48.0,
+      "q1": 40.11,
+      "q3": 57.78
+    },
+    {
+      "category": "자몽홍차",
+      "n": 25,
+      "median": 42.67,
+      "q1": 27.79,
+      "q3": 50.99
+    },
+    {
+      "category": "생강차",
+      "n": 18,
+      "median": 44.99,
+      "q1": 38.25,
+      "q3": 45.22
+    },
+    {
+      "category": "코코아",
+      "n": 16,
+      "median": 37.83,
+      "q1": 33.48,
+      "q3": 41.26
+    },
+    {
+      "category": "우롱차",
+      "n": 15,
+      "median": 0.0,
+      "q1": 0.0,
+      "q3": 4.29
+    },
+    {
+      "category": "쌍화차",
+      "n": 14,
+      "median": 31.42,
+      "q1": 28.77,
+      "q3": 43.21
+    },
+    {
+      "category": "미숫가루",
+      "n": 13,
+      "median": 36.42,
+      "q1": 33.02,
+      "q3": 39.12
+    },
+    {
+      "category": "사과차",
+      "n": 13,
+      "median": 31.99,
+      "q1": 22.02,
+      "q3": 61.52
+    },
+    {
+      "category": "콤부차",
+      "n": 10,
+      "median": 42.5,
+      "q1": 37.0,
+      "q3": 50.02
+    },
+    {
+      "category": "탄산음료",
+      "n": 10,
+      "median": 30.49,
+      "q1": 17.0,
+      "q3": 66.99
+    }
+  ],
+  "created_dates": {
+    "메가커피": {
+      "2022-07-06": 50,
+      "2024-12-13": 15,
+      "2026-11-23": 98
+    },
+    "컴포즈커피": {
+      "2024-09-20": 62
+    },
+    "이디야": {
+      "2022-07-08": 104,
+      "2024-12-10": 91,
+      "2024-12-13": 140
+    },
+    "빽다방": {
+      "2022-06-23": 42,
+      "2025-02-04": 158
+    },
+    "투썸플레이스": {
+      "2022-07-12": 151
+    }
+  },
+  "generated_at": "2026-12-12T16:04:14"
+}
